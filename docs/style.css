@@ -61,21 +61,27 @@ a:focus-visible, button:focus-visible {
   background: rgba(255, 255, 255, .97);
   border-bottom: 1px solid var(--line);
 }
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: none;
+}
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   min-height: 44px;
-  color: var(--blue);
-  font-size: 23px;
-  font-weight: 800;
-  letter-spacing: .035em;
   text-decoration: none;
-  white-space: nowrap;
 }
-.brand-logo { width: 84px; height: 46px; object-fit: cover; object-position: center 52%; flex: none; }
-.brand-wordmark { display: grid; gap: 5px; line-height: 1; }
-.brand-wordmark span { font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .1em; }
+.brand-logo { width: 190px; height: auto; flex: none; }
+.university-brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 60px;
+  padding-right: 18px;
+  border-right: 1px solid var(--line);
+}
+.university-brand img { width: 112px; height: auto; aspect-ratio: 616.2845 / 324.555; }
 .site-nav { display: flex; align-items: center; gap: 24px; }
 .site-nav a {
   display: inline-flex;
@@ -96,18 +102,21 @@ a:focus-visible, button:focus-visible {
   align-items: center;
   padding-block: 64px 56px;
 }
-.hero > .eyebrow { grid-column: 1 / -1; margin-bottom: 34px; }
+.hero > .eyebrow { grid-column: 1 / -1; margin-bottom: 28px; }
 .hero-copy { min-width: 0; }
 .eyebrow {
   border-left: 3px solid var(--orange);
-  padding-left: 12px;
+  padding-left: 14px;
   margin-bottom: 26px;
   color: var(--blue);
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
-  letter-spacing: .025em;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.7;
+  letter-spacing: .01em;
 }
 .lab-suffix { white-space: nowrap; }
+.lab-affiliation { display: inline-block; max-width: 100%; }
 .hero h1 { font-size: clamp(38px, 4.5vw, 50px); line-height: 1.13; letter-spacing: -.045em; }
 .hero h1 > span { display: block; color: var(--blue); }
 .title-tail { white-space: nowrap; }
@@ -184,7 +193,7 @@ footer .small { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid #f
   .hero-art { width: 100%; max-width: 440px; margin: 36px auto 0; }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .site-header { flex-wrap: wrap; gap: 0 16px; padding-block: 10px; }
   .site-nav { flex-basis: 100%; flex-wrap: wrap; gap: 0 24px; padding-block: 6px; }
   .nav-ready .menu-toggle {
@@ -202,6 +211,9 @@ footer .small { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid #f
   .menu-toggle span { font-size: 17px; }
   .nav-ready .site-nav { display: none; }
   .nav-ready[data-menu-open="true"] .site-nav { display: flex; border-top: 1px solid var(--line); margin-top: 10px; }
+}
+
+@media (max-width: 760px) {
   .hero { padding-block: 54px 38px; }
   .pi { grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
   .pi img { width: 140px; }
@@ -210,9 +222,12 @@ footer .small { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid #f
 @media (max-width: 540px) {
   body { font-size: 16px; }
   .site-header { column-gap: 8px; }
-  .brand { gap: 8px; }
-  .brand-logo { width: 72px; height: 40px; }
-  .eyebrow { font-size: 11px; }
+  .brand-group { gap: 10px; }
+  .brand-logo { width: 132px; }
+  .university-brand { min-height: 44px; padding-right: 10px; }
+  .university-brand img { width: 78px; }
+  .nav-ready .menu-toggle { gap: 6px; padding-inline: 6px; font-size: 12px; }
+  .eyebrow { font-size: 12.5px; }
   .deck { font-size: 16px; }
   .section { padding-block: 40px; }
   .lead { font-size: 18px; }
@@ -225,6 +240,14 @@ footer .small { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid #f
   .papers .yr { grid-row: auto; padding: 0; }
   .footer-content { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .footer-contact { flex-direction: row; flex-wrap: wrap; gap: 0 24px; }
+}
+
+@media (max-width: 380px) {
+  .site-header { padding-inline: 16px; }
+  .brand-group { gap: 6px; }
+  .brand-logo { width: 112px; }
+  .university-brand { padding-right: 6px; }
+  .university-brand img { width: 70px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

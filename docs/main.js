@@ -1,7 +1,7 @@
 const header = document.querySelector('.site-header');
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.getElementById('primary-nav');
-const mobileLayout = window.matchMedia('(max-width: 760px)');
+const mobileLayout = window.matchMedia('(max-width: 900px)');
 
 function setMenuOpen(isOpen) {
   header.dataset.menuOpen = String(isOpen);

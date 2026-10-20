@@ -54,5 +54,8 @@ For future updates, edit and preview `docs/`, then commit and push the relevant 
 - Selected publications are attributed to Jiayu Li and include work before the lab was established at NUS.
 - The portrait in `docs/assets/jiayu-li.jpg` comes from the supplied DBE profile materials; contact details use that profile's source and the current CV.
 - The SVG favicon follows the header's blue-and-orange TRACE mark: three frames, an airflow path and three tracer particles. Its URL includes a version parameter to refresh browser icon caches after a change.
+- The header pairs the complete NUS logo on the left with the integrated TRACE SVG lockup on the right. The TRACE lockup extends the existing favicon vector with outlined Manrope ExtraBold lettering; the font's OFL licence remains in `docs/assets/fonts/`.
+- The NUS SVG was copied unchanged from the user-supplied [DISH Lab reference asset](https://decision-analytics.org/assets/nus-logo.svg) on 20 October 2026. Its crest and university namestyle remain together with their original colours and proportions; see the [NUS logo guidelines](https://nus.edu.sg/identity/guidelines/logo-guideline).
+- The hero affiliation includes NUS Department of the Built Environment, with responsive typography. Stylesheet and script URLs include a release version to avoid stale cached header styles and navigation behaviour.
 - No social-preview image is present. Title and description metadata are aligned with TRACE.
 - Keep proposal details, internal editorial notes and historical naming comparisons out of the public HTML.
