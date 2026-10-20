@@ -1,75 +1,58 @@
-# OASIS Lab — website
+# NUS TRACE Lab website
 
-Static website for the **OASIS Lab** (Occupant-centric Air quality and Sustainable Indoor Systems), Department of the Built Environment, National University of Singapore.
+**Multiscale Airflow, Exposure and Environmental Quality**
 
-> *Creating oases of health and comfort in tropical cities.*
+*Tracing air, heat and contaminants across scales.*
 
-## What this is
+Static academic website for Jiayu Li's research group in the Department of the Built Environment, National University of Singapore. TRACE is the adopted lab identity as of 8 September 2026. Where a full expansion is required, use **Tropical Research on Airflow, Climate and Exposure**.
 
-A zero-dependency static site — plain HTML, CSS, and a little JavaScript. No build step, no framework. Edit the files and the site updates. This makes it trivial to host on **GitHub Pages**.
+## Source and structure
 
-```
+The published site uses plain HTML, CSS and a small JavaScript file, with no dependencies or build step. The release in `docs/` is based on the selected `06-nus-simple` design.
+
+```text
 site/
-├── index.html        # all page content (single page, anchor navigation)
-├── css/style.css     # styling (the "oasis" green + sand theme)
-├── js/main.js        # mobile menu + footer year
-└── .nojekyll         # tells GitHub Pages to serve files as-is
+├── docs/                    # GitHub Pages publishing folder
+│   ├── index.html           # About, Research, People, Publications, Join us
+│   ├── style.css
+│   ├── main.js              # mobile navigation and footer year
+│   ├── connected-scales.svg # conceptual hero illustration
+│   ├── favicon.svg
+│   ├── assets/              # portrait, logo, fonts and their licences
+│   └── .nojekyll
+├── index.html               # earlier homepage, outside the publishing folder
+├── css/
+└── js/
 ```
 
-## Editing content
-
-All text lives in `index.html`, organized into clearly commented sections:
-`HERO`, `ABOUT`, `RESEARCH`, `TEAM`, `PUBLICATIONS`, `JOIN US`, `CONTACT`.
-
-Search the file for `TODO` to find the placeholders that still need real content:
-
-- **PI headshot** — replace the `JL` placeholder block with `<img src="img/jiayu-li.jpg" ...>` (create an `img/` folder).
-- **Team members** — a commented `<div class="member">` template is in the TEAM section.
-- **Publications** — a commented `<article class="pub">` template is in the PUBLICATIONS section.
-- **Contact** — room number / building address and an optional map embed or lab photo.
-- **Favicon / social preview image** — `og:image` and favicon are placeholders in `<head>`.
-- **Social links** — LinkedIn / ORCID can be added next to Email + Google Scholar in the TEAM section.
+Keep the four research themes, the name, descriptor, tagline and contact details in sync. Local editorial sources are `../website_copy_draft.md` and `../lab_positioning.md`; the OASIS positioning file is a historical archive. Design candidates are maintained locally under `designs/` and are not part of this release.
 
 ## Preview locally
 
-Any static file server works. For example:
+From this directory:
 
 ```bash
-cd site
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Deploy to GitHub Pages
+Open `http://127.0.0.1:8000/docs/` in a browser. Stop the server when finished.
 
-You have two common options. **Project site** is the simplest.
+## Repository and publishing status
 
-### Option A — project site (`username.github.io/oasis-lab`)
+This folder is an existing Git repository. On 20 October 2026 the GitHub repository was renamed from `JiayuLIAQ/oasis-lab` to `JiayuLIAQ/trace-lab`. Its local `origin` now points to `https://github.com/JiayuLIAQ/trace-lab.git`; access to the remote `main` branch was verified.
 
-1. Create a new GitHub repo, e.g. `oasis-lab`.
-2. Put the contents of this `site/` folder at the **repo root** (so `index.html` is at the top level).
-3. Push to the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial OASIS Lab site"
-   git branch -M main
-   git remote add origin https://github.com/<username>/oasis-lab.git
-   git push -u origin main
-   ```
-4. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, choose `main` / `/ (root)`, save.
-5. The site goes live at `https://<username>.github.io/oasis-lab/` within a minute or two.
+GitHub Pages configuration for this release: **Deploy from a branch**, branch `main`, folder `/docs`, with no custom domain. The public URL is <https://jiayuliaq.github.io/trace-lab/>.
 
-### Option B — user/organization site (`username.github.io`)
+The 20 October 2026 release includes the selected design's shared assets and font licences, uses paths relative to `docs/`, and removes the design preview toolbar and `noindex,nofollow` metadata. Keep `.nojekyll` in the publishing folder.
 
-Same as above, but name the repo exactly `<username>.github.io` and the site serves at `https://<username>.github.io/`.
+For future updates, edit and preview `docs/`, then commit and push the relevant files to `main`. A push rebuilds the published site automatically. Changes to the local design candidates do not update `docs/` automatically.
 
-> **Note:** the `.nojekyll` file is included so GitHub Pages serves the `css/` and `js/` folders without running Jekyll. Keep it.
+## Content maintenance
 
-## Custom domain (optional, later)
-
-To use a domain like `oasislab.sg`, add a `CNAME` file containing the domain at the repo root and configure DNS with your registrar. Configure this under **Settings → Pages → Custom domain**.
-
----
-
-*Content draft and lab positioning live in the parent folder (`../website_copy_draft.md`, `../lab_positioning.md`).*
+- Add named team members, confirmed positions and collaborator profiles as information becomes available.
+- Current recruitment copy welcomes enquiries and links to NUS CDE for application dates and requirements.
+- Selected publications are attributed to Jiayu Li and include work before the lab was established at NUS.
+- The portrait in `docs/assets/jiayu-li.jpg` comes from the supplied DBE profile materials; contact details use that profile's source and the current CV.
+- A text `T` favicon replaces the earlier leaf symbol. A final logo can be added later.
+- No social-preview image is present. Title and description metadata are aligned with TRACE.
+- Keep proposal details, internal editorial notes and historical naming comparisons out of the public HTML.
