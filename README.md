@@ -53,6 +53,6 @@ For future updates, edit and preview `docs/`, then commit and push the relevant 
 - Current recruitment copy welcomes enquiries and links to NUS CDE for application dates and requirements.
 - Selected publications are attributed to Jiayu Li and include work before the lab was established at NUS.
 - The portrait in `docs/assets/jiayu-li.jpg` comes from the supplied DBE profile materials; contact details use that profile's source and the current CV.
-- A text `T` favicon replaces the earlier leaf symbol. A final logo can be added later.
+- The SVG favicon follows the header's blue-and-orange TRACE mark: three frames, an airflow path and three tracer particles. Its URL includes a version parameter to refresh browser icon caches after a change.
 - No social-preview image is present. Title and description metadata are aligned with TRACE.
 - Keep proposal details, internal editorial notes and historical naming comparisons out of the public HTML.

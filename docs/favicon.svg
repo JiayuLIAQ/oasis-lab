@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#003d7c"/>
-  <path d="M14 14h36v9H37v25H27V23H14z" fill="#fff"/>
-  <path d="M14 53h36v4H14z" fill="#ef7c00"/>
+  <title>TRACE Lab</title>
+  <rect width="64" height="64" rx="12" fill="#fff"/>
+  <g transform="translate(-1.6 -2.2) scale(.054)">
+    <g fill="#003d7c">
+      <path d="M159 708 352 660V894H159V821L206 813V852H305V711L206 734V756L159 765Z"/>
+      <path d="M251 614 567 534V894H377V850L512 847V595L301 647V661L251 671Z"/>
+      <path d="M454 484 882 373V894H604V845L813 842V449L507 520V531L454 542Z"/>
+    </g>
+    <g fill="#ef7c00">
+      <path d="M103 816C168 754 217 761 295 772V811C220 798 182 792 103 837Z"/>
+      <path d="M363 767C415 758 454 746 502 724V774C458 792 418 803 363 810Z"/>
+      <path d="M578 693C656 650 731 616 803 596V654C729 674 656 705 578 743Z"/>
+      <circle cx="956" cy="567" r="44"/>
+      <circle cx="1050" cy="530" r="29"/>
+      <circle cx="1122" cy="493" r="23"/>
+    </g>
+  </g>
 </svg>
